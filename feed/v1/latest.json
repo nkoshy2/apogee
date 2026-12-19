@@ -1,0 +1,133 @@
+{
+ "schema": "aims-feed-index",
+ "version": 1,
+ "updated_at": "2026-12-19T10:51:04Z",
+ "runs": [
+  {
+   "run_id": "20261205T142839Z-b801b3",
+   "file": "runs/20261205T142839Z-b801b3.json",
+   "generated_at": "2026-12-05T14:28:39Z",
+   "sha256": "8cb169f5a0976dd2c97924711031947a7890d5bfe41671141ee5337362b9acef"
+  },
+  {
+   "run_id": "20261205T231738Z-40f266",
+   "file": "runs/20261205T231738Z-40f266.json",
+   "generated_at": "2026-12-05T23:17:38Z",
+   "sha256": "42e39c4349526ab1fccb6bf14daf3461f1ce102e6f29cf4c7b138a10bf8ecb0c"
+  },
+  {
+   "run_id": "20261206T142955Z-325180",
+   "file": "runs/20261206T142955Z-325180.json",
+   "generated_at": "2026-12-06T14:29:55Z",
+   "sha256": "fbf9e49e1221db9fc537bc4ce3f3f649e4f042985d63a08720e5327393de6daa"
+  },
+  {
+   "run_id": "20261206T232607Z-1ae3ca",
+   "file": "runs/20261206T232607Z-1ae3ca.json",
+   "generated_at": "2026-12-06T23:26:07Z",
+   "sha256": "b02feffb9edf2f83a22cb7c16aedc68fb8433470ca05ed1757073e69ee62189c"
+  },
+  {
+   "run_id": "20261207T171144Z-095a8b",
+   "file": "runs/20261207T171144Z-095a8b.json",
+   "generated_at": "2026-12-07T17:11:44Z",
+   "sha256": "80495fe8774a792041cd7b7c12fd94412caa99ec1ebff54f0d5fb2cc69b15577"
+  },
+  {
+   "run_id": "20261208T054248Z-756aef",
+   "file": "runs/20261208T054248Z-756aef.json",
+   "generated_at": "2026-12-08T05:42:48Z",
+   "sha256": "4df9641884f8c0441fc22a584f2690cd64a0756fbe6ecdb77768db3451053f6c"
+  },
+  {
+   "run_id": "20261209T024325Z-82bfeb",
+   "file": "runs/20261209T024325Z-82bfeb.json",
+   "generated_at": "2026-12-09T02:43:25Z",
+   "sha256": "8889b89bfa56c767a34b107ec530e79e221f30b56d5da995e24ea413360804d8"
+  },
+  {
+   "run_id": "20261209T190412Z-59fec4",
+   "file": "runs/20261209T190412Z-59fec4.json",
+   "generated_at": "2026-12-09T19:04:12Z",
+   "sha256": "5f534b065de4fbc678f228cab15d806a7307e469e9894dca1c4c568f69c89394"
+  },
+  {
+   "run_id": "20261210T205837Z-48c63a",
+   "file": "runs/20261210T205837Z-48c63a.json",
+   "generated_at": "2026-12-10T20:58:37Z",
+   "sha256": "5525d4b0a05085c02eb4361491b8674e2db9afaa9e8c97b03e875d21c119b56e"
+  },
+  {
+   "run_id": "20261211T220429Z-73329d",
+   "file": "runs/20261211T220429Z-73329d.json",
+   "generated_at": "2026-12-11T22:04:29Z",
+   "sha256": "65f868d716b61d1c7f69d658577cfca224fcc192dbb1578beeeb5e05d199c4db"
+  },
+  {
+   "run_id": "20261212T205150Z-c4340e",
+   "file": "runs/20261212T205150Z-c4340e.json",
+   "generated_at": "2026-12-12T20:51:50Z",
+   "sha256": "ec8ae3f3cd7a8b915ae7ba1cbe4bf33cb6a2557416a80dc1501ebf6ebd27db0f"
+  },
+  {
+   "run_id": "20261213T200146Z-4870b0",
+   "file": "runs/20261213T200146Z-4870b0.json",
+   "generated_at": "2026-12-13T20:01:46Z",
+   "sha256": "74609510369ab364accd77f830e20f01456e2b183a14c1b340e00d489434577c"
+  },
+  {
+   "run_id": "20261214T225244Z-5ad7fd",
+   "file": "runs/20261214T225244Z-5ad7fd.json",
+   "generated_at": "2026-12-14T22:52:44Z",
+   "sha256": "d876d9d04d38bb439e09834cbe100d53921a843ecb349ddcf2127444ddc3014f"
+  },
+  {
+   "run_id": "20261216T011952Z-44b274",
+   "file": "runs/20261216T011952Z-44b274.json",
+   "generated_at": "2026-12-16T01:19:52Z",
+   "sha256": "56c0d0160c6b35ef686d81501ec95c777c82844eb7eb858c72ddb46942f5279e"
+  },
+  {
+   "run_id": "20261216T160432Z-121fc6",
+   "file": "runs/20261216T160432Z-121fc6.json",
+   "generated_at": "2026-12-16T16:04:32Z",
+   "sha256": "3d213287536bc62a4f79757cf5fbfad60a9d9aba71362b81ff37e1dbb15cb218"
+  },
+  {
+   "run_id": "20261216T232743Z-564cd6",
+   "file": "runs/20261216T232743Z-564cd6.json",
+   "generated_at": "2026-12-16T23:27:43Z",
+   "sha256": "f648859e6c742d4f412870e34ef2400caa948b6c52f5410301c1239be3b4fddf"
+  },
+  {
+   "run_id": "20261217T114511Z-82a43a",
+   "file": "runs/20261217T114511Z-82a43a.json",
+   "generated_at": "2026-12-17T11:45:11Z",
+   "sha256": "06c53743b5e9e47a96466cd59c7f0422ac95acaffa26cc674468cb0ed82c9b8b"
+  },
+  {
+   "run_id": "20261217T211818Z-59f616",
+   "file": "runs/20261217T211818Z-59f616.json",
+   "generated_at": "2026-12-17T21:18:18Z",
+   "sha256": "3f91152c5345dfde295131f5e0c8f1adca80cd78cfdfae941b2448ad091c150b"
+  },
+  {
+   "run_id": "20261218T112634Z-c38cac",
+   "file": "runs/20261218T112634Z-c38cac.json",
+   "generated_at": "2026-12-18T11:26:34Z",
+   "sha256": "a7c411c8b810099ef0c2e0ded455e6065821a0e15082b068fdfdadc83011c104"
+  },
+  {
+   "run_id": "20261218T211316Z-b6015c",
+   "file": "runs/20261218T211316Z-b6015c.json",
+   "generated_at": "2026-12-18T21:13:16Z",
+   "sha256": "8ff0b109f5d3f7709be183ee5392ed6320bade5f68a43d368d8f4da64a3a8cf1"
+  },
+  {
+   "run_id": "20261219T105103Z-27168b",
+   "file": "runs/20261219T105103Z-27168b.json",
+   "generated_at": "2026-12-19T10:51:03Z",
+   "sha256": "df7f467fba7fc88d1f350941a40b3e45dba8a8d68c491a2b8801eaf240c1fa37"
+  }
+ ]
+}
